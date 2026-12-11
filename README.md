@@ -1,3 +1,7 @@
+> [!WARNING]
+> This repository is archived. Development has moved to the unified mobile client: [PicHarbor-Mobile](https://github.com/Cc-Cece/PicHarbor-Mobile).
+>
+
 <div align="center">
 
 # PicHarbor Android
@@ -19,7 +23,7 @@ Native Android client for Google Photos backup with embedded Python.
 </p>
 
 <p align="center">
-  Related: <a href="https://github.com/Cc-Cece/PicHarbor">Desktop</a> · <a href="https://github.com/Cc-Cece/PicHarbor-iOS">iOS</a>
+  Related: <a href="https://github.com/Cc-Cece/PicHarbor">Desktop</a> · <a href="https://github.com/Cc-Cece/PicHarbor-Mobile">Mobile (iOS & Android)</a>
 </p>
 
 </div>
