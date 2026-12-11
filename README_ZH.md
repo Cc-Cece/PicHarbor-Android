@@ -1,3 +1,7 @@
+> [!WARNING]
+> 本仓库已归档，开发已迁移至统一的移动端客户端：[PicHarbor-Mobile](https://github.com/Cc-Cece/PicHarbor-Mobile)。
+>
+
 <div align="center">
 
 # PicHarbor Android
@@ -19,7 +23,7 @@
 </p>
 
 <p align="center">
-  相关项目：<a href="https://github.com/Cc-Cece/PicHarbor">Desktop</a> · <a href="https://github.com/Cc-Cece/PicHarbor-iOS">iOS</a>
+  相关项目：<a href="https://github.com/Cc-Cece/PicHarbor">Desktop</a> · <a href="https://github.com/Cc-Cece/PicHarbor-Mobile">移动版（iOS 与 Android）</a>
 </p>
 
 </div>
